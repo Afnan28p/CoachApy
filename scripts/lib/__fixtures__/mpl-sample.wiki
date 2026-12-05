@@ -1,0 +1,39 @@
+{{Matchlist|width=350px|id=MPLIDS17W1|title=Week 1
+|M1={{Match
+    |bestof=3|caster1=Lim Kocul
+    |opponent1={{TeamOpponent|bigetron by vitality}}
+    |opponent2={{TeamOpponent|alter ego}}
+    |date=March 27, 2026 - 15:15{{abbr/ICT}}
+    |map1={{Map|vod=https://www.youtube.com/watch?v=Cq3Z9es59Sw
+        |team1side=blue |team2side=red |length=15:45 |winner=1|mapmode=Expanding Rivers
+        <!-- Hero picks -->
+        |t1h1=Phoveus |t1h2=Leomord |t1h3=Yve |t1h4=Claude |t1h5=Gloo
+        |t2h1=Sora |t2h2=Uranus |t2h3=Valentina |t2h4=YSS |t2h5=Hylos
+        <!-- Hero bans -->
+        |t1b1=baxia |t1b2=guinevere |t1b3=Marcel |t1b4=Lapu-lapu |t1b5=Freya
+        |t2b1=fanny |t2b2=zhuxin |t2b3=kalea |t2b4=khaleed |t2b5=harith
+    }}
+    |map2={{Map|vod=https://www.youtube.com/watch?v=mS-vucgEglw
+        |team1side=blue |team2side=red |length=13:57 |winner=2|mapmode=Flying Cloud
+        |t1h1=sora |t1h2=fredrinn |t1h3=lylia |t1h4=granger |t1h5=khaleed
+        |t2h1=phoveus |t2h2=suyou |t2h3=zetian |t2h4=obsidia |t2h5=marcel
+        |t1b1=baxia |t1b2=guinevere |t1b3=valentina |t1b4=freya |t1b5=uranus
+        |t2b1=fanny |t2b2=zhuxin |t2b3=chip |t2b4=leomord |t2b5=harley
+    }}
+    |map3={{Map|finished=skip}}
+}}
+|M2={{Match
+    |bestof=3
+    |opponent1={{TeamOpponent|natus vincere}}
+    |opponent2={{TeamOpponent|rrq hoshi
+	    |substitutes={{PlayerSubstitutions
+        |{{Substitution|in=Rinz|out=Yehezkiel}}
+        }}
+	}}
+    |date=March 28, 2026 - 15:15{{abbr/ICT}}
+    |map1={{Map|team1side=red |team2side=blue |length=20:59 |winner=2
+        |t1h1=uranus |t1h2=leomord |t1h3=yve |t1h4=freya |t1h5=hylos
+        |t2h1=lapu-lapu |t2h2=guin |t2h3=valen |t2h4=yi sun-shin |t2h5=chou
+    }}
+}}
+}}

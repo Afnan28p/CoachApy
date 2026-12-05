@@ -1,0 +1,37 @@
+{
+  "name": "draft-assistant-mlbb",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "snapshot": "node scripts/build-snapshot.mjs",
+    "test": "vitest run",
+    "mpl": "node --no-warnings scripts/fetch-mpl.mjs",
+    "mpl:steps": "node --no-warnings scripts/draft-steps.mjs",
+    "test:e2e": "npm run build && node e2e/regression.mjs && node e2e/coaching.mjs",
+    "screens": "npm run build && node e2e/screens.mjs"
+  },
+  "dependencies": {
+    "@fontsource/chakra-petch": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "lucide-react": "^1.68.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.6"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.6.2",
+    "postcss": "^8.5.32",
+    "puppeteer-core": "^25.16.0",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,31 @@
+name: Data pro MPL (Liquipedia)
+on:
+  schedule:
+    # Tiap 3 jam. Halaman yang revisinya tidak berubah dilewati (hanya 2-3 request ringan per run).
+    - cron: '15 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mpl-data
+  cancel-in-progress: false
+jobs:
+  mpl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 } # butuh node:sqlite bawaan
+      - name: Ambil data MPL
+        env:
+          # Wajib: Repository variable berisi nama proyek + kontak, mis. "MLBBDraftAssistant/1.0 (kontak@domain.com)"
+          LIQUIPEDIA_USER_AGENT: ${{ vars.LIQUIPEDIA_USER_AGENT }}
+          MPL_REGIONS: ${{ vars.MPL_REGIONS || 'ID,PH,MY' }}
+          MPL_SEASONS: ${{ vars.MPL_SEASONS || 'latest:2' }}
+        run: node --no-warnings scripts/fetch-mpl.mjs
+      - name: Commit data
+        run: |
+          git config user.name "mpl-bot"
+          git config user.email "mpl-bot@users.noreply.github.com"
+          git add data/pro.sqlite public/data/pro
+          git diff --cached --quiet || (git commit -m "chore: data MPL dari Liquipedia" && git push)

@@ -1,0 +1,61 @@
+{
+  "templates": [
+    {
+      "id": "mpl-10ban",
+      "name": "Turnamen MPL (10 ban)",
+      "verified": true,
+      "note": "Format MPL: ban 3+3, pick 1-2-2 (3 pick pertama tiap tim), ban 2+2, pick terakhir 2 per tim.",
+      "steps": [
+        { "type": "ban", "side": "blue" }, { "type": "ban", "side": "red" },
+        { "type": "ban", "side": "blue" }, { "type": "ban", "side": "red" },
+        { "type": "ban", "side": "blue" }, { "type": "ban", "side": "red" },
+        { "type": "pick", "side": "blue" },
+        { "type": "pick", "side": "red" }, { "type": "pick", "side": "red" },
+        { "type": "pick", "side": "blue" }, { "type": "pick", "side": "blue" },
+        { "type": "pick", "side": "red" },
+        { "type": "ban", "side": "red" }, { "type": "ban", "side": "blue" },
+        { "type": "ban", "side": "red" }, { "type": "ban", "side": "blue" },
+        { "type": "pick", "side": "red" },
+        { "type": "pick", "side": "blue" }, { "type": "pick", "side": "blue" },
+        { "type": "pick", "side": "red" }
+      ]
+    },
+    {
+      "id": "ranked-10ban",
+      "name": "Ranked (10 ban)",
+      "verified": false,
+      "note": "Pola pick 1-2-2-2-2-1. Urutan ban ranked per tier/patch perlu diverifikasi di dalam game; template ini memakai urutan ban MPL sebagai default dan bisa diedit di src/data/templates.json.",
+      "steps": [
+        { "type": "ban", "side": "blue" }, { "type": "ban", "side": "red" },
+        { "type": "ban", "side": "blue" }, { "type": "ban", "side": "red" },
+        { "type": "ban", "side": "blue" }, { "type": "ban", "side": "red" },
+        { "type": "pick", "side": "blue" },
+        { "type": "pick", "side": "red" }, { "type": "pick", "side": "red" },
+        { "type": "pick", "side": "blue" }, { "type": "pick", "side": "blue" },
+        { "type": "pick", "side": "red" },
+        { "type": "ban", "side": "red" }, { "type": "ban", "side": "blue" },
+        { "type": "ban", "side": "red" }, { "type": "ban", "side": "blue" },
+        { "type": "pick", "side": "red" },
+        { "type": "pick", "side": "blue" }, { "type": "pick", "side": "blue" },
+        { "type": "pick", "side": "red" }
+      ]
+    },
+    {
+      "id": "ranked-6ban",
+      "name": "Ranked (6 ban)",
+      "verified": false,
+      "note": "Ban 3+3 di awal lalu pick bergantian 1-2-2-2-2-1. Perlu diverifikasi di dalam game sesuai tier dan patch.",
+      "steps": [
+        { "type": "ban", "side": "blue" }, { "type": "ban", "side": "red" },
+        { "type": "ban", "side": "blue" }, { "type": "ban", "side": "red" },
+        { "type": "ban", "side": "blue" }, { "type": "ban", "side": "red" },
+        { "type": "pick", "side": "blue" },
+        { "type": "pick", "side": "red" }, { "type": "pick", "side": "red" },
+        { "type": "pick", "side": "blue" }, { "type": "pick", "side": "blue" },
+        { "type": "pick", "side": "red" }, { "type": "pick", "side": "red" },
+        { "type": "pick", "side": "blue" }, { "type": "pick", "side": "blue" },
+        { "type": "pick", "side": "red" }
+      ]
+    }
+  ]
+}

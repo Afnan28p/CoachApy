@@ -1,0 +1,5 @@
+{
+  "minShare": 0.15,
+  "minSample": 8,
+  "flexBonus": [0.4, 0.25, 0, 0, 0]
+}
