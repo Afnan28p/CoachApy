@@ -9,10 +9,10 @@
       "synergySource": "rone"
     },
     {
-      "rank": "epic",
+      "rank": "glory",
       "days": 7,
-      "file": "snapshot-epic-7d.json",
-      "generatedAt": "2026-12-05T14:04:56.255Z",
+      "file": "snapshot-glory-7d.json",
+      "generatedAt": "2026-12-05T14:07:59.849Z",
       "source": "rone",
       "synergySource": "rone"
     },
@@ -20,35 +20,35 @@
       "rank": "all",
       "days": 7,
       "file": "snapshot-all-7d.json",
-      "generatedAt": "2026-12-05T14:07:59.849Z",
-      "source": "rone",
-      "synergySource": "rone"
+      "generatedAt": "2026-12-06T09:32:42.486Z",
+      "source": "mlbbhub",
+      "synergySource": "carried"
+    },
+    {
+      "rank": "epic",
+      "days": 7,
+      "file": "snapshot-epic-7d.json",
+      "generatedAt": "2026-12-06T09:32:42.486Z",
+      "source": "mlbbhub",
+      "synergySource": "carried"
     },
     {
       "rank": "legend",
       "days": 7,
       "file": "snapshot-legend-7d.json",
-      "generatedAt": "2026-12-05T14:07:59.849Z",
-      "source": "rone",
-      "synergySource": "rone"
+      "generatedAt": "2026-12-06T09:32:42.486Z",
+      "source": "mlbbhub",
+      "synergySource": "carried"
     },
     {
       "rank": "mythic",
       "days": 7,
       "file": "snapshot-mythic-7d.json",
-      "generatedAt": "2026-12-05T14:07:59.849Z",
-      "source": "rone",
-      "synergySource": "rone"
-    },
-    {
-      "rank": "glory",
-      "days": 7,
-      "file": "snapshot-glory-7d.json",
-      "generatedAt": "2026-12-05T14:07:59.849Z",
-      "source": "rone",
-      "synergySource": "rone"
+      "generatedAt": "2026-12-06T09:32:42.486Z",
+      "source": "mlbbhub",
+      "synergySource": "carried"
     }
   ],
   "patch": "2.1.18",
-  "generatedAt": "2026-12-05T14:07:59.849Z"
+  "generatedAt": "2026-12-06T09:32:42.486Z"
 }
