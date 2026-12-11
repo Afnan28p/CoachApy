@@ -20,7 +20,7 @@
       "rank": "all",
       "days": 7,
       "file": "snapshot-all-7d.json",
-      "generatedAt": "2026-12-10T16:02:38.196Z",
+      "generatedAt": "2026-12-11T17:14:10.880Z",
       "source": "mlbbhub",
       "synergySource": "carried"
     },
@@ -28,7 +28,7 @@
       "rank": "epic",
       "days": 7,
       "file": "snapshot-epic-7d.json",
-      "generatedAt": "2026-12-10T16:02:38.196Z",
+      "generatedAt": "2026-12-11T17:14:10.880Z",
       "source": "mlbbhub",
       "synergySource": "carried"
     },
@@ -36,7 +36,7 @@
       "rank": "legend",
       "days": 7,
       "file": "snapshot-legend-7d.json",
-      "generatedAt": "2026-12-10T16:02:38.196Z",
+      "generatedAt": "2026-12-11T17:14:10.880Z",
       "source": "mlbbhub",
       "synergySource": "carried"
     },
@@ -44,11 +44,11 @@
       "rank": "mythic",
       "days": 7,
       "file": "snapshot-mythic-7d.json",
-      "generatedAt": "2026-12-10T16:02:38.196Z",
+      "generatedAt": "2026-12-11T17:14:10.880Z",
       "source": "mlbbhub",
       "synergySource": "carried"
     }
   ],
   "patch": "2.1.18",
-  "generatedAt": "2026-12-10T16:02:38.196Z"
+  "generatedAt": "2026-12-11T17:14:10.880Z"
 }
