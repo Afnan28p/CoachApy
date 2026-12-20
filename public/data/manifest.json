@@ -1,18 +1,10 @@
 {
   "snapshots": [
     {
-      "rank": "glory",
-      "days": 7,
-      "file": "snapshot-glory-7d.json",
-      "generatedAt": "2026-12-18T07:24:46.430Z",
-      "source": "rone",
-      "synergySource": "rone"
-    },
-    {
       "rank": "all",
       "days": 7,
       "file": "snapshot-all-7d.json",
-      "generatedAt": "2026-12-19T07:05:57.727Z",
+      "generatedAt": "2026-12-20T07:12:42.141Z",
       "source": "rone",
       "synergySource": "rone"
     },
@@ -20,7 +12,7 @@
       "rank": "epic",
       "days": 7,
       "file": "snapshot-epic-7d.json",
-      "generatedAt": "2026-12-19T07:05:57.727Z",
+      "generatedAt": "2026-12-20T07:12:42.141Z",
       "source": "rone",
       "synergySource": "rone"
     },
@@ -28,7 +20,7 @@
       "rank": "legend",
       "days": 7,
       "file": "snapshot-legend-7d.json",
-      "generatedAt": "2026-12-19T07:05:57.727Z",
+      "generatedAt": "2026-12-20T07:12:42.141Z",
       "source": "rone",
       "synergySource": "rone"
     },
@@ -36,7 +28,7 @@
       "rank": "mythic",
       "days": 7,
       "file": "snapshot-mythic-7d.json",
-      "generatedAt": "2026-12-19T07:05:57.727Z",
+      "generatedAt": "2026-12-20T07:12:42.141Z",
       "source": "rone",
       "synergySource": "rone"
     },
@@ -44,11 +36,19 @@
       "rank": "honor",
       "days": 7,
       "file": "snapshot-honor-7d.json",
-      "generatedAt": "2026-12-19T07:05:57.727Z",
+      "generatedAt": "2026-12-20T07:12:42.141Z",
+      "source": "rone",
+      "synergySource": "rone"
+    },
+    {
+      "rank": "glory",
+      "days": 7,
+      "file": "snapshot-glory-7d.json",
+      "generatedAt": "2026-12-20T07:12:42.141Z",
       "source": "rone",
       "synergySource": "rone"
     }
   ],
   "patch": "2.1.18",
-  "generatedAt": "2026-12-19T07:05:57.727Z"
+  "generatedAt": "2026-12-20T07:12:42.141Z"
 }
